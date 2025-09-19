@@ -1,0 +1,13 @@
+seed: 42
+paths:
+  img_dir: "data/processed/png"
+  csv: "data/processed/labels.csv"
+  models: "models"
+train:
+  img_size: 512
+  batch_size: 16
+  epochs: 5
+  lr: 3e-4
+  num_workers: 8
+model:
+  name: "resnet50"
