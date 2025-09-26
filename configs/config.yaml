@@ -1,13 +1,15 @@
 seed: 42
 paths:
-  img_dir: "data/processed/png"
-  csv: "data/processed/labels.csv"
+  img_dir: "data/raw/cbis_ddsm/jpeg"
+  csv: "data/raw/cbis_ddsm/csv"      # points to the folder with all csvs
   models: "models"
+
 train:
   img_size: 512
   batch_size: 16
   epochs: 5
   lr: 3e-4
   num_workers: 8
+
 model:
   name: "resnet50"

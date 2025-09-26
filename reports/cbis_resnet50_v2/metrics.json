@@ -1,0 +1,7 @@
+{
+  "test_auc": 0.6965007912783542,
+  "test_pr_auc": 0.6513854237425315,
+  "sensitivity_at_90_spec": 0.3617021276595745,
+  "specificity_achieved": 0.9173553719008265,
+  "threshold": 0.5185930132865906
+}
