@@ -1,9 +1,16 @@
-data/
-models/
+# data & artifacts
+data/raw/
+data/interim/
 logs/
 __pycache__/
-*.ipynb_checkpoints
-.env
-*.ckpt
 *.pt
-*.onnx
+*.pth
+*.out
+*.err
+
+# notebooks checkpoints
+.ipynb_checkpoints/
+
+# OS/editor
+.DS_Store
+.vscode/
