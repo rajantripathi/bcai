@@ -1,0 +1,14 @@
+cat > environment.yml << 'EOF'
+name: bcai
+channels: [pytorch, nvidia, conda-forge]
+dependencies:
+  - python=3.11
+  - pytorch
+  - torchvision
+  - cudatoolkit  # omit on CPU-only machines
+  - scikit-learn
+  - pandas
+  - pillow
+  - matplotlib
+  - tqdm
+EOF

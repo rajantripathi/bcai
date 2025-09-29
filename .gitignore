@@ -1,16 +1,19 @@
+cat > .gitignore << 'EOF'
 # data & artifacts
 data/raw/
 data/interim/
 logs/
-__pycache__/
-*.pt
-*.pth
-*.out
-*.err
+reports/**/test_image_preds.csv
+reports/**/test_patient_preds.csv
+models/*.pt
+models/*.pth
 
-# notebooks checkpoints
+# python
+__pycache__/
+*.pyc
 .ipynb_checkpoints/
 
-# OS/editor
+# editors & OS
 .DS_Store
 .vscode/
+EOF

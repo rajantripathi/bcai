@@ -1,2 +1,3 @@
-111,10
-45,49
+,Pred_Benign,Pred_Malignant
+True_Benign,111,10
+True_Malignant,45,49

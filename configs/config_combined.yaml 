@@ -1,0 +1,16 @@
+seed: 42
+paths:
+  train_csv: "data/processed/splits/train.csv"
+  val_csv:   "data/processed/splits/val.csv"
+  test_csv:  "data/processed/splits/test.csv"
+  models:    "models"
+  init_weights: "models/efficientnet_b2_cbis_v1.pt"
+train:
+  img_size: 512
+  batch_size: 16
+  epochs: 10
+  lr: 3e-4
+  num_workers: 8
+model:
+  name: "efficientnet_b2"
+  num_classes: 2
